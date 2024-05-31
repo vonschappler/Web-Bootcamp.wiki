@@ -1,3 +1,5 @@
 # Navigation
 
-1. [Home](./Web Bootcamp)
+1. [Home](./Web-Bootcamp)
+1. [Front-end WebDevelopment](./Front-End-Web-Development)
+1. [Introduction to HTML](./Introduction-to-HTML)
