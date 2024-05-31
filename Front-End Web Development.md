@@ -11,6 +11,16 @@ Below we have a quick overview on how this communication happnes:
 1. The DNS will look up for the IP (internet protocol) address registered to the webiste address provided
 1. The IP address will be sent yo the client computer through the ISP, so then the client can access directly the server computer for that site
 
+```mermaid
+sequenceDiagram
+Client->>+ISP:Requests a site
+ISP->>+DNS:Reaches DNS server
+DNS->>+ISP:Returns the IP from the site server
+ISP->>+Client:Pass the IP
+Client->>+Website Server:Reach the server directly
+Website Server->>+Client: Sends HTML, CSS and Javascript
+```
+
 <hr>
 
 ## How Websites work?
@@ -25,3 +35,7 @@ When it comes to **websites** this servers will provide to the client on each re
 
 The browser is a software responsible to decode those three types of files into the actual website.
 
+```mermaid
+graph LR
+HMTL-- with  ---CSS -- with ---Javascript-- produces ---Website
+```
