@@ -12,6 +12,20 @@ It's important to note that some sections of the course were simply introductory
 
 ## Section/Modues Listing
 
+1. [Front-End Web Devevelopment](./Front-End-Web-Development)
+
+This section explains some concepts that any web developer should know when working on their personal or customer projects.
+
+2. [Introduction to HTML](./Introduction-to-HTML)
+
+This section is an introductory section to HTML, on which the basic concepts of HTML are treated, and some common HTML tags are used to create basic HTML websites.
+
+<hr>
+
+3. [Intermeditate HTML](./Intermediate-HTML)
+
+This section is focused into explaning some other tags used frequently when working with HTML.
+
 <hr>
 
 # Coding Challenges
@@ -29,4 +43,3 @@ The final code for each project developed has its own repository when they reach
 The final code presented in the list below also may have differ a bit from the final code presented on this main code repository, since parts of them required some small adaptations in order to work properly with github pages, once their preview are hosted on **Github Pages**, when possible. What matters is the concept behind them, so both for that purpose, either the final code of the project inside this main repository or from their indivudal repository can be used as reference to check which **concepts** were discussed/taught/learned during the project excecution.
 
 ## Main Projects Listing
-
