@@ -1,4 +1,4 @@
-## What is HTML
+p## What is HTML
 
 HTML stands for HyperText Markup Language. We can break this definition in order to have a better understand of what this means:
 
@@ -27,7 +27,7 @@ As already discussed, HTML tags declarations always start with an opening tag `<
 >  flowchart LR
 >    subgraph "HTML Element"
 >      direction LR
->      a["#lt;tagname&gt;"]---b[content]--- c["#lt;tagname/&gt;"]
+>      a["#lt;tagname>"]---b[content]--- c["#lt;tagname/>"]
 >    end
 > ```
 
@@ -51,14 +51,19 @@ The paragraph element is used in a similar way to the `<h>` element. The differe
 Without the paragraph, the plain text written inside the **HTML** file would be placed in a single line, making it impossible to define where a paragraph ends and the other starts. Another application of this tag is to help users with screen reader to understand and have a better control (like for example skipping paragraphs) of the contents into the HTML file.
 
 ```mermaid
-flowchart LR
+flowchart TD
   subgraph "Without paragraph"
-  a["Paragragh one. Paragraph two."]
+    direction LR
+    a["Paragragh one. Paragraph two."]
   end
   subgraph "With paragraph"
-  b["Paragragh one.
-  Paragraph two."]
+    direction LR
+    b["Paragragh one.
+      Paragraph two."]
+    c["#lt;p>Paragraph one.#lt;/p>
+      #lt;p>Paragraph two.#lt;/p>"]
   end
+c -- renders on screen --> b
 ```
 
 <hr>
@@ -75,7 +80,7 @@ They are defined a bit differently from what we have seen so far and also we nee
 flowchart LR
   subgraph "HTML Element"
     direction LR
-    a["#lt;tagname /&gt;"]
+    a["#lt;tagname />"]
   end
 ```
 
