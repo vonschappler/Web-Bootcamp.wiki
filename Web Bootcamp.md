@@ -28,6 +28,12 @@ This section is focused into explaning some other tags used frequently when work
 
 <hr>
 
+4. [Multi-page Websites](./Multi-page-Websites)
+
+This section goes a little deeper into some HTML concetps and teaches how to creat links between websites with multiple pages.
+
+<hr>
+
 # Coding Challenges
 
 During the course, some coding challenges were suggested. Some of them were concluded with succes, other not. Some of them may have sightly different code from the suggested solution presented by the instructor because of the individual way of code each person has and when those situations happen, the specific code has an additional commit with the provided solution.
