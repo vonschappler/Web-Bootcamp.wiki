@@ -34,6 +34,12 @@ This section goes a little deeper into some HTML concetps and teaches how to cre
 
 <hr>
 
+5. [Introduction to CSS](./Introduction-to-CSS)
+
+This section is focused into explaining the basic concetps of CSS, used for styling websites.
+
+<hr>
+
 # Coding Challenges
 
 During the course, some coding challenges were suggested. Some of them were concluded with succes, other not. Some of them may have sightly different code from the suggested solution presented by the instructor because of the individual way of code each person has and when those situations happen, the specific code has an additional commit with the provided solution.
@@ -49,3 +55,7 @@ The final code for each project developed has its own repository when they reach
 The final code presented in the list below also may have differ a bit from the final code presented on this main code repository, since parts of them required some small adaptations in order to work properly with github pages, once their preview are hosted on **Github Pages**, when possible. What matters is the concept behind them, so both for that purpose, either the final code of the project inside this main repository or from their indivudal repository can be used as reference to check which **concepts** were discussed/taught/learned during the project excecution.
 
 ## Main Projects Listing
+
+1. Online Resume: a simple resume created using basic HTML tags and multi-website navigation
+    1. [Project Code](https://github.com/vonschappler/online-resume)
+    1. [Deployment Preview](https://vonschappler.github.io/online-resume/)
