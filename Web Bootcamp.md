@@ -40,6 +40,12 @@ This section is focused into explaining the basic concetps of CSS, used for styl
 
 <hr>
 
+6. [CSS Properties](./CSS-Properties)
+
+This section provides more details about some of the most used and important CSS properties.
+
+<hr>
+
 # Coding Challenges
 
 During the course, some coding challenges were suggested. Some of them were concluded with succes, other not. Some of them may have sightly different code from the suggested solution presented by the instructor because of the individual way of code each person has and when those situations happen, the specific code has an additional commit with the provided solution.
@@ -57,5 +63,5 @@ The final code presented in the list below also may have differ a bit from the f
 ## Main Projects Listing
 
 1. Online Resume: a simple resume created using basic HTML tags and multi-website navigation
-    1. [Project Code](https://github.com/vonschappler/online-resume)
-    1. [Deployment Preview](https://vonschappler.github.io/online-resume/)
+   1. [Project Code](https://github.com/vonschappler/online-resume)
+   1. [Deployment Preview](https://vonschappler.github.io/online-resume/)
