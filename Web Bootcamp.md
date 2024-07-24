@@ -46,6 +46,12 @@ This section provides more details about some of the most used and important CSS
 
 <hr>
 
+7. [Intermediate CSS](./Intermediate-CSS)
+
+This section provides more details about intermediate CSS rules, such as combining selectors and positioning elements with CSS.
+
+<hr>
+
 # Coding Challenges
 
 During the course, some coding challenges were suggested. Some of them were concluded with succes, other not. Some of them may have sightly different code from the suggested solution presented by the instructor because of the individual way of code each person has and when those situations happen, the specific code has an additional commit with the provided solution.
