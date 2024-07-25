@@ -50,6 +50,12 @@ This section provides more details about intermediate CSS rules, such as combini
 
 <hr>
 
+8. [Advanced CSS](./Advanced-CSS)
+
+This section provides more details over some advanced CSS rules, which among them, the use of the display and float properties and how to use media queries to create responsive websites.
+
+<hr>
+
 ## Coding Challenges
 
 During the course, some coding challenges were suggested. Some of them were concluded with succes, other not. Some of them may have sightly different code from the suggested solution presented by the instructor because of the individual way of code each person has and when those situations happen, the specific code has an additional commit with the provided solution.
