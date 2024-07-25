@@ -14,7 +14,7 @@
       by <strong>Dr. Angela Yu</strong>
     </p>
     <span>
-      To navigate through the sestions of this wiki, use the sidebar on the
+      To navigate through the sections of this wiki, use the sidebar on the
       right
     </span>
   </main>
