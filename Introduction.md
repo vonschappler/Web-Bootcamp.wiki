@@ -56,6 +56,12 @@ This section provides more details over some advanced CSS rules, which among the
 
 <hr>
 
+8. [Flexbox](./Flexbox)
+
+This section details how to created responsive layouts using CSS flexboxes.
+
+<hr>
+
 ## Coding Challenges
 
 During the course, some coding challenges were suggested. Some of them were concluded with succes, other not. Some of them may have sightly different code from the suggested solution presented by the instructor because of the individual way of code each person has and when those situations happen, the specific code has an additional commit with the provided solution.
