@@ -56,9 +56,15 @@ This section provides more details over some advanced CSS rules, which among the
 
 <hr>
 
-8. [Flexbox](./Flexbox)
+9. [Flexbox](./Flexbox)
 
 This section details how to created responsive layouts using CSS flexboxes.
+
+<hr>
+
+10. [Grid](./Grid)
+
+This section details how to created responsive layouts using CSS grid.
 
 <hr>
 
