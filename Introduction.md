@@ -58,15 +58,19 @@ This section provides more details over some advanced CSS rules, which among the
 
 9. [Flexbox](./Flexbox)
 
-This section details how to created responsive layouts using CSS flexboxes.
+This section details how to create responsive layouts using CSS flexboxes.
 
 <hr>
 
 10. [Grid](./Grid)
 
-This section details how to created responsive layouts using CSS grid.
+This section details how to create responsive layouts using CSS grid.
 
 <hr>
+
+1. [Bootstrap](./Bootstrap)
+
+This section show how to use one of the most common libraries/frameworks for frontend design, Bootstrap.
 
 ## Coding Challenges
 
