@@ -97,6 +97,9 @@ The final code presented in the list below also may have differ a bit from the f
 1. Online Resume: a simple resume created using basic HTML tags and multi-website navigation
    1. [Project Code](https://github.com/vonschappler/online-resume)
    1. [Deployment Preview](https://vonschappler.github.io/online-resume/)
+1. Personal Website: a single-page website, created using HTML and CSS to be showcased as a personal website
+   1. [Project Code](https://github.com/vonschappler/personal-website)
+   1. [Deployment Preview](https://vonschappler.github.io/personal-website/)
 
 <!--1. Personal Website: a single page webiste created using **pure** HTML and CSS
    1. [Project Code](https://github.com/vonschappler/personal-website)
