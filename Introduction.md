@@ -68,13 +68,19 @@ This section details how to create responsive layouts using CSS grid.
 
 <hr>
 
-1. [Bootstrap](./Bootstrap)
+11. [Bootstrap](./Bootstrap)
 
 This section show how to use one of the most common libraries/frameworks for frontend design, Bootstrap.
 
+<hr>
+
+12. [Webdesign School](./Webdesign-School)
+
+This section gives insights on how to design a website as well as it details some theory about the subject
+
 ## Coding Challenges
 
-During the course, some coding challenges were suggested. Some of them were concluded with succes, other not. Some of them may have sightly different code from the suggested solution presented by the instructor because of the individual way of code each person has and when those situations happen, the specific code has an additional commit with the provided solution.
+During the course, some coding challenges were suggested. Some of them were concluded with success, others not. Some of them may have sightly different code from the suggested solution presented by the instructor because of the individual way of code each person has and when those situations happen, the specific code has an additional commit with the provided solution.
 
 ### Coding Challenges Listing
 
@@ -91,3 +97,8 @@ The final code presented in the list below also may have differ a bit from the f
 1. Online Resume: a simple resume created using basic HTML tags and multi-website navigation
    1. [Project Code](https://github.com/vonschappler/online-resume)
    1. [Deployment Preview](https://vonschappler.github.io/online-resume/)
+
+<!--1. Personal Website: a single page webiste created using **pure** HTML and CSS
+   1. [Project Code](https://github.com/vonschappler/personal-website)
+   1. [Deployment Preview](https://vonschappler.github.io/personal-website/)
+-->
